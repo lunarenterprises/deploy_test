@@ -7679,3 +7679,26 @@
 {"level":"info","message":"MySQL database connected successfully","service":"user-service","timestamp":"2026-02-13 13:35:16"}
 {"level":"info","message":"::ffff:127.0.0.1 - - [13/Feb/2026:08:08:07 +0000] \"GET /easygo HTTP/1.1\" 200 35 \"-\" \"-\"","service":"user-service","timestamp":"2026-02-13 13:38:07"}
 {"level":"info","message":"MySQL database connected successfully","service":"user-service","timestamp":"2026-02-13 13:38:07"}
+{"level":"error","message":"Database connection failed db.connect is not a function","service":"user-service","stack":"TypeError: db.connect is not a function\n    at Object.<anonymous> (C:\\Users\\anant\\OneDrive\\Desktop\\LUNAR_BACKEND\\AaDeploy_Test\\easygo.js:96:12)\n    at Module._compile (node:internal/modules/cjs/loader:1469:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)\n    at Module.load (node:internal/modules/cjs/loader:1288:32)\n    at Module._load (node:internal/modules/cjs/loader:1104:12)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:12)\n    at node:internal/main/run_main_module:28:49","timestamp":"2026-02-13 13:58:58"}
+{"level":"info","message":"Running in development with HTTP","service":"user-service","timestamp":"2026-02-13 13:58:58"}
+{"level":"info","message":"Server running on port 7006","service":"user-service","timestamp":"2026-02-13 13:58:58"}
+{"level":"info","message":"MySQL database connected successfully","service":"user-service","timestamp":"2026-02-13 13:58:58"}
+{"level":"error","message":"Database connection failed db.connect is not a function","service":"user-service","stack":"TypeError: db.connect is not a function\n    at Object.<anonymous> (C:\\Users\\anant\\OneDrive\\Desktop\\LUNAR_BACKEND\\AaDeploy_Test\\easygo.js:96:12)\n    at Module._compile (node:internal/modules/cjs/loader:1469:14)\n    at Module._extensions..js (node:internal/modules/cjs/loader:1548:10)\n    at Module.load (node:internal/modules/cjs/loader:1288:32)\n    at Module._load (node:internal/modules/cjs/loader:1104:12)\n    at Function.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:173:12)\n    at node:internal/main/run_main_module:28:49","timestamp":"2026-02-13 14:01:51"}
+{"level":"info","message":"Running in development with HTTP","service":"user-service","timestamp":"2026-02-13 14:01:51"}
+{"level":"info","message":"Server running on port 7010","service":"user-service","timestamp":"2026-02-13 14:01:51"}
+{"level":"info","message":"MySQL database connected successfully","service":"user-service","timestamp":"2026-02-13 14:01:51"}
+{"level":"info","message":"Running in development with HTTP","service":"user-service","timestamp":"2026-02-13 14:03:19"}
+{"level":"info","message":"server running on port 7010","service":"user-service","timestamp":"2026-02-13 14:03:19"}
+{"level":"info","message":"MySQL database connected successfully","service":"user-service","timestamp":"2026-02-13 14:03:20"}
+{"level":"info","message":"Running in development with HTTP","service":"user-service","timestamp":"2026-02-13 14:05:58"}
+{"level":"info","message":"server running on port 7010","service":"user-service","timestamp":"2026-02-13 14:05:59"}
+{"level":"info","message":"MySQL database connected successfully","service":"user-service","timestamp":"2026-02-13 14:05:59"}
+{"code":"ER_NOT_SUPPORTED_AUTH_MODE","error":"ER_NOT_SUPPORTED_AUTH_MODE: Client does not support authentication protocol requested by server; consider upgrading MySQL client","level":"error","message":"MySQL connection failed","service":"user-service","timestamp":"2026-02-13 14:06:15"}
+{"code":"ER_NOT_SUPPORTED_AUTH_MODE","error":"ER_NOT_SUPPORTED_AUTH_MODE: Client does not support authentication protocol requested by server; consider upgrading MySQL client","level":"error","message":"MySQL connection failed","service":"user-service","timestamp":"2026-02-13 14:06:27"}
+{"code":"ER_NOT_SUPPORTED_AUTH_MODE","error":"ER_NOT_SUPPORTED_AUTH_MODE: Client does not support authentication protocol requested by server; consider upgrading MySQL client","level":"error","message":"MySQL connection failed","service":"user-service","timestamp":"2026-02-13 14:19:23"}
+{"level":"info","message":"Running in development with HTTP","service":"user-service","timestamp":"2026-02-13 14:19:49"}
+{"level":"info","message":"server running on port 7010","service":"user-service","timestamp":"2026-02-13 14:19:50"}
+{"level":"info","message":"MySQL database connected successfully","service":"user-service","timestamp":"2026-02-13 14:19:50"}
+{"level":"info","message":"Running in development with HTTP","service":"user-service","timestamp":"2026-02-13 14:22:02"}
+{"level":"info","message":"server running on port 7010","service":"user-service","timestamp":"2026-02-13 14:22:04"}
+{"level":"info","message":"MySQL database connected successfully","service":"user-service","timestamp":"2026-02-13 14:22:04"}

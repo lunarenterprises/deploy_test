@@ -93,8 +93,15 @@ const route = express.Router();
 const logger = require('./util/logger'); // make sure path is correct
 const { verifyToken } = require('./middleware/auth'); // Auth middleware
 
-route.get('/', (req, res) => {
-    res.status(200).json({ message: 'Testing route success' });
+// Example GET / route
+route.get("/", async (req, res) => {
+    try {
+        // Optional: fetch from DB
+        // const users = await db.query("SELECT * FROM users LIMIT 1");
+        res.status(200).json({ message: "Testing route success" });
+    } catch (err) {
+        res.status(500).json({ error: err.message });
+    }
 });
 
 // ========================
